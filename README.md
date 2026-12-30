@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ashish Kumar Mohapatra — AI and Software Engineering" width="100%" />
+<img src="https://raw.githubusercontent.com/Ashish-kumar78/Ashish-kumar78/main/assets/banner.svg" width="100%" alt="Ashish Kumar Mohapatra" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer;Machine+Learning+%26+Computer+Vision;Backend+Engineering;Turning+Ideas+Into+Intelligent+Systems" alt="Aspiring AI Engineer, Machine Learning, Computer Vision and Backend Engineering" />
 
