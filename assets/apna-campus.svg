@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 190" width="570" height="190" role="img" aria-label="APNA CAMPUS — Intelligent campus management">
+<defs><linearGradient id="bg"><stop stop-color="#101e30"/><stop offset="1" stop-color="#101526"/></linearGradient></defs>
+<rect x="1" y="1" width="568" height="188" rx="15" fill="url(#bg)" stroke="#384660" stroke-width="2"/>
+<rect x="2" y="20" width="4" height="150" rx="2" fill="#43d9e5"/>
+<rect x="23" y="43" width="95" height="86" rx="13" fill="#43d9e5" opacity=".085"/>
+<g fill="none" stroke="#43d9e5" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M35 66 L70 41 L105 66 V107 H35Z M49 84H61V98H49Z M79 84H91V98H79Z M64 107V89H76V107"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="137" y="38" font-size="12" font-weight="bold" fill="#43d9e5" letter-spacing="1">BPUT HACKATHON • RUNNER-UP</text>
+<text x="137" y="74" font-size="26" font-weight="bold" fill="#f1f5f9">APNA CAMPUS</text>
+<text x="137" y="104" font-size="17" fill="#b9cbe0">Intelligent campus management</text>
+<path d="M137 122H541" stroke="#314059"/>
+<text x="137" y="151" font-size="15" font-weight="bold" fill="#43d9e5">React  /  NestJS  /  PostgreSQL</text>
+</g><circle cx="541" cy="21" r="4" fill="#43d9e5"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+</svg>

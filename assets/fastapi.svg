@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 190" width="570" height="190" role="img" aria-label="FastAPI E-commerce — REST API backend engineering">
+<defs><linearGradient id="bg"><stop stop-color="#101e30"/><stop offset="1" stop-color="#101526"/></linearGradient></defs>
+<rect x="1" y="1" width="568" height="188" rx="15" fill="url(#bg)" stroke="#384660" stroke-width="2"/>
+<rect x="2" y="20" width="4" height="150" rx="2" fill="#63e6b9"/>
+<rect x="23" y="43" width="95" height="86" rx="13" fill="#63e6b9" opacity=".085"/>
+<g fill="none" stroke="#63e6b9" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M37 52H103V75H37Z M37 88H103V111H37Z M45 64H54 M45 99H54 M91 64H96 M91 99H96 M70 75V88"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="137" y="38" font-size="12" font-weight="bold" fill="#63e6b9" letter-spacing="1">BACKEND DEVELOPMENT</text>
+<text x="137" y="74" font-size="26" font-weight="bold" fill="#f1f5f9">FastAPI E-commerce</text>
+<text x="137" y="104" font-size="17" fill="#b9cbe0">REST API backend engineering</text>
+<path d="M137 122H541" stroke="#314059"/>
+<text x="137" y="151" font-size="15" font-weight="bold" fill="#63e6b9">Python  /  FastAPI</text>
+</g><circle cx="541" cy="21" r="4" fill="#63e6b9"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
